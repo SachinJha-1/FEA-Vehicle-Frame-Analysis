@@ -54,6 +54,6 @@ The objective is to investigate their structural behaviour under specified loadi
 Comparative evaluation of the structural behaviour of bicycle, electric bike and tricycle frames using numerical simulation.
 
 ## Author
-
-B.Tech Mechanical Engineering Project  
+Sachin Kumar Jha
+B.Tech Mechanical Engineering 
 Tezpur University
